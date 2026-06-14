@@ -176,12 +176,19 @@ const ProductList = () => {
               </div>
             </div>
 
-            <button
+            {/* <button
               onClick={handleSubmit}
               className="py-4 px-10 mt-5 rounded-lg text-lg font-bold bg-pink-600"
             >
               Submit
-            </button>
+            </button> */
+            <button
+  onClick={handleSubmit}
+  className="py-4 px-10 mt-5 rounded-lg text-lg font-bold bg-pink-600"
+>
+  Submit Product
+</button>
+}
           </div>
         </div>
       </div>
